@@ -4,9 +4,9 @@
     "net10.0": {
       "Boutquin.Domain": {
         "type": "Direct",
-        "requested": "[1.0.1, 1.0.1]",
-        "resolved": "1.0.1",
-        "contentHash": "tT7PhmUGA3ziZCFX/6TafzJANtg1gP6V/HV+Dt6M6s1+8+NKYQHbIXQgbg8mpnXJCaIr7X+yy2Pa63SCqrb2Yw=="
+        "requested": "[1.1.0, 1.1.0]",
+        "resolved": "1.1.0",
+        "contentHash": "pEPPEFAKXV75+wob8yhIDV3uNyCUdK83qe5TbKxq+ki0h4A3gugNyC3Q6shKiyY+QfTxebtPwNfgJmyUZVUaqA=="
       },
       "Boutquin.MarketData.Abstractions": {
         "type": "Direct",
@@ -79,20 +79,20 @@
       },
       "Boutquin.Storage.Domain": {
         "type": "CentralTransitive",
-        "requested": "[2.0.1, 2.0.1]",
-        "resolved": "2.0.1",
-        "contentHash": "1A0Dn2pU1RFia0qLyfBx8ZfX5T/HCyiswx9MxRxPU6WI18omgqdeHbZKyZ7+3gxgKa7MfxLOAJFInxtPCEXGmQ==",
+        "requested": "[2.1.0, 2.1.0]",
+        "resolved": "2.1.0",
+        "contentHash": "ix3AtghOi6NJwmwqzbQfza0OypoGDmsihpe1hsoK0AiB5ved7YLaJ1uxObH7FNMXW7D0ldm8cUs2BiXEfmZGCg==",
         "dependencies": {
-          "Boutquin.Domain": "[1.0.1]"
+          "Boutquin.Domain": "[1.1.0]"
         }
       }
     },
     "net11.0": {
       "Boutquin.Domain": {
         "type": "Direct",
-        "requested": "[1.0.1, 1.0.1]",
-        "resolved": "1.0.1",
-        "contentHash": "tT7PhmUGA3ziZCFX/6TafzJANtg1gP6V/HV+Dt6M6s1+8+NKYQHbIXQgbg8mpnXJCaIr7X+yy2Pa63SCqrb2Yw=="
+        "requested": "[1.1.0, 1.1.0]",
+        "resolved": "1.1.0",
+        "contentHash": "pEPPEFAKXV75+wob8yhIDV3uNyCUdK83qe5TbKxq+ki0h4A3gugNyC3Q6shKiyY+QfTxebtPwNfgJmyUZVUaqA=="
       },
       "Boutquin.MarketData.Abstractions": {
         "type": "Direct",
@@ -165,11 +165,11 @@
       },
       "Boutquin.Storage.Domain": {
         "type": "CentralTransitive",
-        "requested": "[2.0.1, 2.0.1]",
-        "resolved": "2.0.1",
-        "contentHash": "1A0Dn2pU1RFia0qLyfBx8ZfX5T/HCyiswx9MxRxPU6WI18omgqdeHbZKyZ7+3gxgKa7MfxLOAJFInxtPCEXGmQ==",
+        "requested": "[2.1.0, 2.1.0]",
+        "resolved": "2.1.0",
+        "contentHash": "ix3AtghOi6NJwmwqzbQfza0OypoGDmsihpe1hsoK0AiB5ved7YLaJ1uxObH7FNMXW7D0ldm8cUs2BiXEfmZGCg==",
         "dependencies": {
-          "Boutquin.Domain": "[1.0.1]"
+          "Boutquin.Domain": "[1.1.0]"
         }
       }
     }
