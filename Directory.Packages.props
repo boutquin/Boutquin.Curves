@@ -23,8 +23,8 @@
     <PackageVersion Include="Microsoft.Extensions.Logging" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Logging.Console" Version="11.0.1" />
 
-    <PackageVersion Include="Boutquin.Domain" Version="[1.0.1]" />
-    <PackageVersion Include="Boutquin.Storage.Domain" Version="[2.0.1]" />
+    <PackageVersion Include="Boutquin.Domain" Version="[1.1.0]" />
+    <PackageVersion Include="Boutquin.Storage.Domain" Version="[2.1.0]" />
     <PackageVersion Include="Boutquin.Storage.Infrastructure" Version="[2.0.1]" />
 
     <!-- MarketData kernel packages -->
