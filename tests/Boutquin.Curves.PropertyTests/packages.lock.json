@@ -16,12 +16,12 @@
       },
       "FsCheck.Xunit": {
         "type": "Direct",
-        "requested": "[3.6.0, )",
-        "resolved": "3.6.0",
-        "contentHash": "+J9ukJ8v79Fc8RyNWhduzHlSCA85pc8EKZqewru9nE6E3ytaDVdkx9FbjFwDsERNLj4VkQ0zfMTLAAo915FhtQ==",
+        "requested": "[3.6.1, )",
+        "resolved": "3.6.1",
+        "contentHash": "LuuxFui0B4DuuH7/Qbn4/JHAGEgle7fuLrIktycgkvgWfESdjdFw11m6emNimPWFKi3ldW/U6v/M5XmxtRqgsg==",
         "dependencies": {
           "FSharp.Core": "5.0.2",
-          "FsCheck": "[3.6.0]",
+          "FsCheck": "[3.6.1]",
           "xunit.extensibility.execution": "[2.4.1, 3.0.0)"
         }
       },
@@ -71,8 +71,8 @@
       },
       "FsCheck": {
         "type": "Transitive",
-        "resolved": "3.6.0",
-        "contentHash": "XjZ5sWf/QKLqB9aMKG7FvrT/8Ak2fPo0ygRstindBWZWU8P3EcmvYJ5UkX0daIL4+bZeaiD9ThkftGlIx3ZewQ==",
+        "resolved": "3.6.1",
+        "contentHash": "1L4MdyFQWxsnfIYHt6stPsKMPLqoi5jU89Ag025vo2Koq2Dp8m9GaGCt4dfFQ7hef0O7kaOcetBo3CTYSixMwg==",
         "dependencies": {
           "FSharp.Core": "5.0.2"
         }
@@ -151,7 +151,7 @@
       "boutquin.curves.abstractions": {
         "type": "Project",
         "dependencies": {
-          "Boutquin.Domain": "[1.0.1, 1.0.1]",
+          "Boutquin.Domain": "[1.1.0, 1.1.0]",
           "Boutquin.MarketData.Abstractions": "[3.0.0, 3.0.0]",
           "Boutquin.MarketData.Conventions": "[3.0.0, 3.0.0]",
           "Boutquin.MarketData.DayCount": "[3.0.0, 3.0.0]"
@@ -177,14 +177,14 @@
         "type": "Project",
         "dependencies": {
           "Boutquin.Curves.Abstractions": "[1.0.0, )",
-          "Boutquin.Numerics": "[2.0.0, 2.0.0]"
+          "Boutquin.Numerics": "[2.1.0, 2.1.0]"
         }
       },
       "Boutquin.Domain": {
         "type": "CentralTransitive",
-        "requested": "[1.0.1, 1.0.1]",
-        "resolved": "1.0.1",
-        "contentHash": "tT7PhmUGA3ziZCFX/6TafzJANtg1gP6V/HV+Dt6M6s1+8+NKYQHbIXQgbg8mpnXJCaIr7X+yy2Pa63SCqrb2Yw=="
+        "requested": "[1.1.0, 1.1.0]",
+        "resolved": "1.1.0",
+        "contentHash": "pEPPEFAKXV75+wob8yhIDV3uNyCUdK83qe5TbKxq+ki0h4A3gugNyC3Q6shKiyY+QfTxebtPwNfgJmyUZVUaqA=="
       },
       "Boutquin.MarketData.Abstractions": {
         "type": "CentralTransitive",
@@ -225,17 +225,17 @@
       },
       "Boutquin.Numerics": {
         "type": "CentralTransitive",
-        "requested": "[2.0.0, 2.0.0]",
-        "resolved": "2.0.0",
-        "contentHash": "v+JJIdYniXIaqCyzzC4rkqU+mFTfISamCr/benuoW8TjeiP4vXVNtrWE+Jt2sFym14OYiRyv6cMPFQ1kVcq3Dw=="
+        "requested": "[2.1.0, 2.1.0]",
+        "resolved": "2.1.0",
+        "contentHash": "efIQQPmGlisvWTjaW28BJoutiMbl77C3x1rIjeRSzBuC98VAZD1MCFKZZ23LSY2EkzgFcK2LPNWrwKL++zJ2QQ=="
       },
       "Boutquin.Storage.Domain": {
         "type": "CentralTransitive",
-        "requested": "[2.0.1, 2.0.1]",
-        "resolved": "2.0.1",
-        "contentHash": "1A0Dn2pU1RFia0qLyfBx8ZfX5T/HCyiswx9MxRxPU6WI18omgqdeHbZKyZ7+3gxgKa7MfxLOAJFInxtPCEXGmQ==",
+        "requested": "[2.1.0, 2.1.0]",
+        "resolved": "2.1.0",
+        "contentHash": "ix3AtghOi6NJwmwqzbQfza0OypoGDmsihpe1hsoK0AiB5ved7YLaJ1uxObH7FNMXW7D0ldm8cUs2BiXEfmZGCg==",
         "dependencies": {
-          "Boutquin.Domain": "[1.0.1]"
+          "Boutquin.Domain": "[1.1.0]"
         }
       },
       "FSharp.Core": {
@@ -266,12 +266,12 @@
       },
       "FsCheck.Xunit": {
         "type": "Direct",
-        "requested": "[3.6.0, )",
-        "resolved": "3.6.0",
-        "contentHash": "+J9ukJ8v79Fc8RyNWhduzHlSCA85pc8EKZqewru9nE6E3ytaDVdkx9FbjFwDsERNLj4VkQ0zfMTLAAo915FhtQ==",
+        "requested": "[3.6.1, )",
+        "resolved": "3.6.1",
+        "contentHash": "LuuxFui0B4DuuH7/Qbn4/JHAGEgle7fuLrIktycgkvgWfESdjdFw11m6emNimPWFKi3ldW/U6v/M5XmxtRqgsg==",
         "dependencies": {
           "FSharp.Core": "5.0.2",
-          "FsCheck": "[3.6.0]",
+          "FsCheck": "[3.6.1]",
           "xunit.extensibility.execution": "[2.4.1, 3.0.0)"
         }
       },
@@ -321,8 +321,8 @@
       },
       "FsCheck": {
         "type": "Transitive",
-        "resolved": "3.6.0",
-        "contentHash": "XjZ5sWf/QKLqB9aMKG7FvrT/8Ak2fPo0ygRstindBWZWU8P3EcmvYJ5UkX0daIL4+bZeaiD9ThkftGlIx3ZewQ==",
+        "resolved": "3.6.1",
+        "contentHash": "1L4MdyFQWxsnfIYHt6stPsKMPLqoi5jU89Ag025vo2Koq2Dp8m9GaGCt4dfFQ7hef0O7kaOcetBo3CTYSixMwg==",
         "dependencies": {
           "FSharp.Core": "5.0.2"
         }
@@ -401,7 +401,7 @@
       "boutquin.curves.abstractions": {
         "type": "Project",
         "dependencies": {
-          "Boutquin.Domain": "[1.0.1, 1.0.1]",
+          "Boutquin.Domain": "[1.1.0, 1.1.0]",
           "Boutquin.MarketData.Abstractions": "[3.0.0, 3.0.0]",
           "Boutquin.MarketData.Conventions": "[3.0.0, 3.0.0]",
           "Boutquin.MarketData.DayCount": "[3.0.0, 3.0.0]"
@@ -427,14 +427,14 @@
         "type": "Project",
         "dependencies": {
           "Boutquin.Curves.Abstractions": "[1.0.0, )",
-          "Boutquin.Numerics": "[2.0.0, 2.0.0]"
+          "Boutquin.Numerics": "[2.1.0, 2.1.0]"
         }
       },
       "Boutquin.Domain": {
         "type": "CentralTransitive",
-        "requested": "[1.0.1, 1.0.1]",
-        "resolved": "1.0.1",
-        "contentHash": "tT7PhmUGA3ziZCFX/6TafzJANtg1gP6V/HV+Dt6M6s1+8+NKYQHbIXQgbg8mpnXJCaIr7X+yy2Pa63SCqrb2Yw=="
+        "requested": "[1.1.0, 1.1.0]",
+        "resolved": "1.1.0",
+        "contentHash": "pEPPEFAKXV75+wob8yhIDV3uNyCUdK83qe5TbKxq+ki0h4A3gugNyC3Q6shKiyY+QfTxebtPwNfgJmyUZVUaqA=="
       },
       "Boutquin.MarketData.Abstractions": {
         "type": "CentralTransitive",
@@ -475,17 +475,17 @@
       },
       "Boutquin.Numerics": {
         "type": "CentralTransitive",
-        "requested": "[2.0.0, 2.0.0]",
-        "resolved": "2.0.0",
-        "contentHash": "v+JJIdYniXIaqCyzzC4rkqU+mFTfISamCr/benuoW8TjeiP4vXVNtrWE+Jt2sFym14OYiRyv6cMPFQ1kVcq3Dw=="
+        "requested": "[2.1.0, 2.1.0]",
+        "resolved": "2.1.0",
+        "contentHash": "efIQQPmGlisvWTjaW28BJoutiMbl77C3x1rIjeRSzBuC98VAZD1MCFKZZ23LSY2EkzgFcK2LPNWrwKL++zJ2QQ=="
       },
       "Boutquin.Storage.Domain": {
         "type": "CentralTransitive",
-        "requested": "[2.0.1, 2.0.1]",
-        "resolved": "2.0.1",
-        "contentHash": "1A0Dn2pU1RFia0qLyfBx8ZfX5T/HCyiswx9MxRxPU6WI18omgqdeHbZKyZ7+3gxgKa7MfxLOAJFInxtPCEXGmQ==",
+        "requested": "[2.1.0, 2.1.0]",
+        "resolved": "2.1.0",
+        "contentHash": "ix3AtghOi6NJwmwqzbQfza0OypoGDmsihpe1hsoK0AiB5ved7YLaJ1uxObH7FNMXW7D0ldm8cUs2BiXEfmZGCg==",
         "dependencies": {
-          "Boutquin.Domain": "[1.0.1]"
+          "Boutquin.Domain": "[1.1.0]"
         }
       },
       "FSharp.Core": {
