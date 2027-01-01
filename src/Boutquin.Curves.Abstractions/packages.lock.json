@@ -10,21 +10,21 @@
       },
       "Boutquin.MarketData.Abstractions": {
         "type": "Direct",
-        "requested": "[3.0.0, 3.0.0]",
-        "resolved": "3.0.0",
-        "contentHash": "eAkotKSpmLLycKC+i18WElkVPNMpMnWCeyxN+WjcbJVWtIc3gEIY7xuAb3mk081htVP8hFj2tobMIZUHfrsRBA==",
+        "requested": "[3.1.0, 3.1.0]",
+        "resolved": "3.1.0",
+        "contentHash": "szKhOODQ1gd1cQ9n/Tg9K1bx02N3U1BQoGL5l5Gwx8nbeOMH7pruXUvE7hiBVBIvpKBbnLf4TZnTDkJtHws0sw==",
         "dependencies": {
-          "Boutquin.Domain": "1.0.1",
-          "Boutquin.Storage.Domain": "2.0.1"
+          "Boutquin.Domain": "1.1.0",
+          "Boutquin.Storage.Domain": "2.1.0"
         }
       },
       "Boutquin.MarketData.Conventions": {
         "type": "Direct",
-        "requested": "[3.0.0, 3.0.0]",
-        "resolved": "3.0.0",
-        "contentHash": "7uLEKos9jj0J8lJHJP8ZdC/uZWyNGe4yGWchTsG+JE5xyz8NLc4UWeT8NwuAF32oc0fTM28aEOepdzKxM6ufyw==",
+        "requested": "[3.1.0, 3.1.0]",
+        "resolved": "3.1.0",
+        "contentHash": "qjyFgpmvPQI7w9ol5L/Vz1CJnbcu9twHRtxUdmv6FecAxfCMSxAttcNYnHpJ3OcyBdz5hDJPy+uN78iFj+BUlA==",
         "dependencies": {
-          "Boutquin.MarketData.Abstractions": "3.0.0"
+          "Boutquin.MarketData.Abstractions": "3.1.0"
         }
       },
       "Boutquin.MarketData.DayCount": {
@@ -96,21 +96,21 @@
       },
       "Boutquin.MarketData.Abstractions": {
         "type": "Direct",
-        "requested": "[3.0.0, 3.0.0]",
-        "resolved": "3.0.0",
-        "contentHash": "eAkotKSpmLLycKC+i18WElkVPNMpMnWCeyxN+WjcbJVWtIc3gEIY7xuAb3mk081htVP8hFj2tobMIZUHfrsRBA==",
+        "requested": "[3.1.0, 3.1.0]",
+        "resolved": "3.1.0",
+        "contentHash": "szKhOODQ1gd1cQ9n/Tg9K1bx02N3U1BQoGL5l5Gwx8nbeOMH7pruXUvE7hiBVBIvpKBbnLf4TZnTDkJtHws0sw==",
         "dependencies": {
-          "Boutquin.Domain": "1.0.1",
-          "Boutquin.Storage.Domain": "2.0.1"
+          "Boutquin.Domain": "1.1.0",
+          "Boutquin.Storage.Domain": "2.1.0"
         }
       },
       "Boutquin.MarketData.Conventions": {
         "type": "Direct",
-        "requested": "[3.0.0, 3.0.0]",
-        "resolved": "3.0.0",
-        "contentHash": "7uLEKos9jj0J8lJHJP8ZdC/uZWyNGe4yGWchTsG+JE5xyz8NLc4UWeT8NwuAF32oc0fTM28aEOepdzKxM6ufyw==",
+        "requested": "[3.1.0, 3.1.0]",
+        "resolved": "3.1.0",
+        "contentHash": "qjyFgpmvPQI7w9ol5L/Vz1CJnbcu9twHRtxUdmv6FecAxfCMSxAttcNYnHpJ3OcyBdz5hDJPy+uN78iFj+BUlA==",
         "dependencies": {
-          "Boutquin.MarketData.Abstractions": "3.0.0"
+          "Boutquin.MarketData.Abstractions": "3.1.0"
         }
       },
       "Boutquin.MarketData.DayCount": {
