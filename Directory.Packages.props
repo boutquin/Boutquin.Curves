@@ -28,8 +28,8 @@
     <PackageVersion Include="Boutquin.Storage.Infrastructure" Version="[2.0.1]" />
 
     <!-- MarketData kernel packages -->
-    <PackageVersion Include="Boutquin.MarketData.Abstractions" Version="[3.0.0]" />
-    <PackageVersion Include="Boutquin.MarketData.Calendars" Version="[3.0.0]" />
+    <PackageVersion Include="Boutquin.MarketData.Abstractions" Version="[3.1.0]" />
+    <PackageVersion Include="Boutquin.MarketData.Calendars" Version="[3.1.0]" />
     <PackageVersion Include="Boutquin.MarketData.Conventions" Version="[3.0.0]" />
     <PackageVersion Include="Boutquin.MarketData.DayCount" Version="[3.0.0]" />
     <PackageVersion Include="Boutquin.MarketData.Orchestration" Version="[3.0.0]" />
